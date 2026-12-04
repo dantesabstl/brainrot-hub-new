@@ -1,39 +1,9 @@
 <!doctype html>
-<html lang="ru">
-<head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0d1726"><title>BRAINROT HUB</title>
-<link rel="stylesheet" href="style.css">
-<script src="https://telegram.org/js/telegram-web-app.js"></script>
-</head>
-<body>
-<div class="app-shell">
-<header class="topbar">
-<button class="brand" id="homeBtn" aria-label="На главную"><img class="brand-logo" src="brainrot-hub-logo.jpg" alt="BRAINROT HUB"></button>
-<div class="balance-pill"><span class="coin">V</span><strong id="balance">0</strong></div>
-</header>
-<main>
-<section class="hero">
-<div class="eyebrow">ТВОЯ BRAINROT-ЭКОСИСТЕМА</div>
-<h1>Открывай.<br><span>Собирай.</span> Обменивай.</h1>
-<p>Добро пожаловать в BRAINROT HUB.</p>
-<div class="hero-actions"><button class="primary-btn" data-scroll="cases">Смотреть кейсы <span>↘</span></button><button class="secondary-btn" data-scroll="inventory">Мой инвентарь</button></div>
-<div class="hero-glow"></div><div class="hero-symbol">BH</div>
-</section>
-<section class="section" id="cases">
-<div class="section-heading"><div><div class="eyebrow">ИСПЫТАЙ УДАЧУ</div><h2>Кейсы</h2></div><span class="section-count">03 КАТЕГОРИИ</span></div>
-<div class="case-grid">
-<article class="case-card case-yellow"><div class="case-art"><span>✦</span></div><div class="case-info"><h3>Обычный</h3><p>Первый шаг в коллекцию</p></div><button class="case-btn" data-case="Обычный">Скоро <span>↗</span></button></article>
-<article class="case-card case-purple"><div class="case-art"><span>✧</span></div><div class="case-info"><h3>Редкий</h3><p>Для охотников за редкостями</p></div><button class="case-btn" data-case="Редкий">Скоро <span>↗</span></button></article>
-<article class="case-card case-blue"><div class="case-art"><span>⬡</span></div><div class="case-info"><h3>Легендарный</h3><p>Самые желанные находки</p></div><button class="case-btn" data-case="Легендарный">Скоро <span>↗</span></button></article>
-</div><p class="section-note">Цены, содержимое и открытие кейсов подключим после настройки сервера.</p>
-</section>
-<section class="section" id="inventory"><div class="section-heading"><div><div class="eyebrow">ТВОИ НАХОДКИ</div><h2>Инвентарь</h2></div><span class="section-count">0 ПРЕДМЕТОВ</span></div>
-<div class="empty-state"><div class="empty-icon">◇</div><h3>Пока здесь пусто</h3><p>Открытые Brainrot появятся здесь.</p></div></section>
-<section class="section" id="withdraw"><div class="section-heading"><div><div class="eyebrow">УПРАВЛЕНИЕ ПРЕДМЕТАМИ</div><h2>Вывод</h2></div></div>
-<div class="withdraw-panel"><div><span class="rule-number">01</span><p>Минимальная стоимость одного Brainrot для вывода — <b>50</b>.</p></div><div><span class="rule-number">02</span><p>За одну заявку можно выбрать не больше <b>3 Brainrot</b>.</p></div><button class="secondary-btn full-btn" id="withdrawBtn">Перейти к выводу</button></div></section>
-</main>
-<nav class="bottom-nav"><button class="nav-item active" data-scroll="cases"><span>◇</span>Кейсы</button><button class="nav-item" data-scroll="inventory"><span>▦</span>Инвентарь</button><button class="nav-item" data-scroll="withdraw"><span>⇧</span>Вывод</button></nav>
-<footer>BRAINROT HUB <span>•</span> VEX ECONOMY</footer>
-</div><div class="toast" id="toast" role="status"></div><script src="script.js"></script>
-</body></html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b1220"><title>BRAINROT HUB</title><link rel="stylesheet" href="style.css"><script src="https://telegram.org/js/telegram-web-app.js"></script></head>
+<body><div class="app">
+<header class="topbar"><button class="icon-btn" id="menuBtn" aria-label="Открыть меню">☰</button><button class="brand" id="homeBtn"><img src="brainrot-hub-logo.jpg" alt="BRAINROT HUB"></button><button class="balance" id="topup"><span class="vcoin">V</span><b id="balance">0</b><small>＋</small></button></header>
+<main id="view" aria-live="polite"></main>
+<nav class="bottom-nav"><button class="nav active" data-page="cases"><span>▦</span>Кейсы</button><button class="nav" data-page="upgrade"><span>↗</span>Апгрейд</button><button class="nav" data-page="free"><span>🎁</span>Бесплатно</button><button class="nav" data-page="profile"><span>◉</span>Профиль</button></nav>
+</div>
+<div class="overlay" id="overlay"></div><aside class="drawer" id="drawer"><div class="drawer-head"><img src="drago.webp"><div><b id="drawerName">Игрок</b><small>ID: <span id="drawerId">BH7K2P9XQ1</span></small><strong>🟡 <span id="drawerBalance">0</span> VEX</strong></div></div><div class="drawer-links"><button data-page="profile">◉ Профиль</button><button data-page="settings">⚙️ Настройки</button><button data-page="faq">❔ FAQ</button><button data-page="support">✉️ Поддержка</button><button data-page="about">ⓘ О проекте</button></div><p class="drawer-foot">BRAINROT HUB · VEX</p></aside>
+<div class="modal-wrap" id="modal"><div class="modal"><button class="modal-close" id="modalClose">×</button><div id="modalContent"></div></div></div><div class="toast" id="toast"></div><script src="script.js"></script></body></html>
